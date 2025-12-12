@@ -1,0 +1,28 @@
+{
+	"name": "vue-component-meta",
+	"version": "3.1.8",
+	"license": "MIT",
+	"files": [
+		"**/*.js",
+		"**/*.d.ts"
+	],
+	"sideEffects": false,
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/vuejs/language-tools.git",
+		"directory": "packages/component-meta"
+	},
+	"dependencies": {
+		"@volar/typescript": "2.4.27",
+		"@vue/language-core": "3.1.8",
+		"path-browserify": "^1.0.1",
+		"vue-component-type-helpers": "3.1.8"
+	},
+	"peerDependencies": {
+		"typescript": "*"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.4",
+		"@types/path-browserify": "^1.0.1"
+	}
+}
